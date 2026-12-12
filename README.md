@@ -26,10 +26,6 @@
   <img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-red" alt="All rights reserved" />
 </p>
 
-> [!NOTE]
-> This repository is a project showcase. The source code, trained model and detailed design are private.
-> See [Rights and Access](#-rights-and-access).
-
 ---
 
 ## 🎬 The Problem
@@ -275,6 +271,9 @@ written permission from the team. See [LICENSE](LICENSE).
 The King Khalid University name and logo belong to the university. Other product names belong to their owners.
 
 For questions, collaboration or academic access, please open an issue in this repository.
+
+> [!NOTE]
+> This repository is a project showcase. The source code, trained model and detailed design are private.
 
 ---
 
