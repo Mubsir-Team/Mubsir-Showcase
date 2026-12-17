@@ -127,13 +127,13 @@ One small deviation means little. MUBSIR adds up the deviations over the last 5,
 the three channels together, so a low-and-slow leak becomes visible. On the dashboard, the analyst can switch between
 the same three periods.
 
-Here is a simple example of how small daily actions add up:
+Here is a simple example of how small actions add up over 20 working days:
 
-| | Day 1 | Day 2 | Day 3 | Day 4 |
+| | Days 1–5 | Days 6–10 | Days 11–15 | Days 16–20 |
 |---|:---:|:---:|:---:|:---:|
-| **What happened** | A few extra e-mails | A few copied files | A few uploads | A few extra e-mails |
-| **Seen alone** | Looks harmless | Looks harmless | Looks harmless | Looks harmless |
-| **Seen together** | Small deviation | Growing | Growing | **Clear pattern** |
+| **What happened** | A few extra e-mails | A few files copied to USB | A few web uploads | A few extra e-mails |
+| **Each day alone** | Looks harmless | Looks harmless | Looks harmless | Looks harmless |
+| **All days together** | Small deviation | Growing | Growing | **Clear pattern** |
 
 ### Step 4: Calculate the risk and explain it
 
