@@ -214,14 +214,14 @@ MUBSIR is designed to handle sensitive employee data, so it is protected in seve
 
 | Layer | How it is protected |
 |---|---|
-| **Sign-in** | Passwords are hashed with Argon2id. Every user also needs a one-time code from an authenticator app (2FA). Repeated failed sign-ins lock the account temporarily. |
+| **Sign-in** | Passwords are hashed with Argon2id. Every user also needs a one-time code from an authenticator app (2FA). Five wrong passwords in a row lock the account temporarily; wrong codes are slowed down by the request limits. |
 | **Access** | Analysts and administrators have separate roles and pages. Permissions are checked on the server, not only hidden in the interface. |
-| **Stored data** | Employee names, e-mail addresses, 2FA secrets and analyst notes are encrypted before they are stored. |
+| **Stored data** | The names and e-mail addresses of employees and system users, 2FA secrets and analyst notes are encrypted before they are stored. Activity records are not: they keep the addresses that messages were sent to, because detection needs them. |
 | **Data in transit** | Connections between the browser, dashboard, detection service and database are encrypted with TLS. |
 | **Database** | The dashboard and the detection service use separate accounts, each with only the permissions it needs. |
 | **Model** | The model's SHA-256 fingerprint is checked before every run. If a file was changed, scoring stops. |
 | **Application** | User input is validated on the server, database queries are parameterized, and excessive requests are limited. |
-| **Audit log** | Sign-ins, alert reviews and administrative actions are recorded, and the records are protected from being changed or deleted. |
+| **Audit log** | Sign-ins, alert reviews and administrative actions are recorded, and the dashboard and detection accounts cannot change or delete the records. Only the database administrator could remove this protection. |
 
 **Planned for real deployment:** verifying the sources that send activity logs, checking incoming logs, and applying data
 retention rules.
